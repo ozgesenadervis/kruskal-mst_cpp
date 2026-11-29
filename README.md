@@ -56,13 +56,13 @@ The purpose of this project is to understand and compare two different approache
 
 ## Screenshots
 ### Kruskal's Algorithm
-![Kruskal](screenshots/kruskal.png)
+![Kruskal](kruskal.png)
 
 ### Prim's Algorithm
-![Prim](screenshots/prim.png)
+![Prim](prim.png)
 
 ### Performance Comparison
-![Performance](screenshots/performance.png)
+![Performance](performance.png)
 
 ## Author
 Özge Sena Derviş
