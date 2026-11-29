@@ -1,35 +1,61 @@
-# Kruskal's Minimum Spanning Tree (MST)
-A C++ implementation of Kruskal's Algorithm to find the Minimum Spanning Tree (MST) of a weighted graph.
+# Kruskal and Prim Algorithms – Minimum Spanning Tree
 
 ## Project Description
-This project implements Kruskal's Algorithm to generate a Minimum Spanning Tree (MST) for a weighted graph.
-The project models a fiber optic cable network, where nodes represent network points and edges represent possible connections with associated costs.
+This project implements two Minimum Spanning Tree (MST) algorithms, Kruskal's Algorithm and Prim's Algorithm, using C++.
 
-The goal is to determine the minimum-cost network that connects all nodes without forming cycles. Kruskal's Algorithm achieves this by selecting the lowest-cost edges while maintaining connectivity.
+The program finds the minimum total cost of connecting all vertices in a weighted undirected graph. It also compares both algorithms based on their results and execution times.
 
-## Concepts and Data Structures Used
-Graph Data Structure
-Disjoint Set Union (DSU / Union-Find)
-Path Compression
-Union by Rank
-Greedy Algorithm
+## Features
+- Implementation of Kruskal's Algorithm
+- Implementation of Prim's Algorithm
+- Cycle detection
+- Connectivity checking
+- Input validation
+- Selected and rejected edge reporting
+- Minimum spanning tree cost calculation
+- Execution time measurement
+- Algorithm complexity analysis
+- Comparison of both algorithms
 
-The Disjoint Set Union structure is used to track connected components and prevent cycle formation while building the Minimum Spanning Tree.
+## Languages
+- C++
 
-## Algorithm Steps
-1. Sort all edges in ascending order based on their weights.
-2. Initially place each vertex in its own set.
-3. Process the edges one by one, starting with the lowest weight.
-4. If an edge connects two different sets, add it to the MST.
-5. Merge the sets using the Union-Find structure.
-6. Continue until V - 1 edges have been selected.
+## Algorithm Complexity
+| Algorithm | Time Complexity | Space Complexity |
+|---|---|---|
+| Kruskal's Algorithm | O(E log E) | O(V + E) |
+| Prim's Algorithm | O(E log V) | O(V + E) |
 
-## Programming Language
-C++
+## How to Run
+1. Clone the repository.
+2. Open the project in a C++ IDE or compiler.
+3. Compile and run the source code.
+4. Enter the number of vertices and edges.
+5. Enter each edge with its start vertex, end vertex, and cost.
+
+## Example Input
+```text
+Number of vertices: 4
+Number of edges: 5
+
+0 1 10
+0 2 6
+0 3 5
+1 3 15
+2 3 4
+```
+
+## Expected Result
+Both algorithms should find the same Minimum Spanning Tree cost:
+```text
+Minimum Cost: 19
+```
+
+## Purpose
+The purpose of this project is to understand and compare two different approaches to solving the Minimum Spanning Tree problem using graph algorithms.
 
 ## Project Visualization
-![Minimum Spanning Tree](kruskal-mst-output.png)
-![Minimum Spanning Tree](kruskal-mst-visualization.png)
+
 
 ## Author
 Özge Sena Derviş
