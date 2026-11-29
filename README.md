@@ -54,8 +54,15 @@ Minimum Cost: 19
 ## Purpose
 The purpose of this project is to understand and compare two different approaches to solving the Minimum Spanning Tree problem using graph algorithms.
 
-## Project Visualization
+## Screenshots
+### Kruskal's Algorithm
+![Kruskal](screenshots/kruskal.png)
 
+### Prim's Algorithm
+![Prim](screenshots/prim.png)
+
+### Performance Comparison
+![Performance](screenshots/performance.png)
 
 ## Author
 Özge Sena Derviş
